@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # 2024_Region8_AnalysisTool
 R Shiny Application designed to assist EPA and Region 8 states and tribal
 nations with accessing, analyzing and visualizing Water Quality Portal (WQP) 
